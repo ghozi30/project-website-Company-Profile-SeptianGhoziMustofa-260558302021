@@ -24,13 +24,13 @@ Website Company Profile untuk brand fashion **STILVA — Everyday Apparel (Est. 
 Project ini dibangun menggunakan teknologi web *front-end* statis tanpa memerlukan proses *build*:
 
 - **HTML5** — Struktur semantik halaman web.
-- **CSS3** (`style.css`) — Custom CSS variables, *architectural grid overlay*, animasi *marquee*, dan styling micro-interactions.
+- **CSS3** (`assets/css/style.css`) — Custom CSS variables, *architectural grid overlay*, animasi *marquee*, dan styling micro-interactions.
 - **Tailwind CSS (CDN)** — Utility-first CSS framework dengan konfigurasi palet warna dan tipografi kustom.
-- **JavaScript (Vanilla ES6+)** (`app.js`) — Logika filter katalog, modal produk, scrollspy, navigasi mobile, dan integrasi WhatsApp.
+- **JavaScript (Vanilla ES6+)** (`assets/js/app.js`) — Logika filter katalog, modal produk, scrollspy, navigasi mobile, dan integrasi WhatsApp.
 - **GSAP 3.12.5 & ScrollTrigger (CDN)** — Library animasi untuk preloader, *scroll-reveal*, dan *metric count-up*.
 - **Lucide Icons (CDN)** — Koleksi ikon vektor yang bersih dan ringan.
 - **Google Fonts** — Tipografi `Cormorant Garamond`, `Plus Jakarta Sans`, dan `JetBrains Mono`.
-- **SVG Vector Assets** (`logo.svg`, `logo-icon.svg`) — Aset logo vektor resolusi tinggi.
+- **SVG Vector Assets** (`assets/images/logo.svg`, `assets/images/logo-icon.svg`) — Aset logo vektor resolusi tinggi.
 
 ---
 
@@ -38,12 +38,16 @@ Project ini dibangun menggunakan teknologi web *front-end* statis tanpa memerluk
 
 ```text
 project-website-Company-Profile-Ghozi-260558302021/
-├── index.html       # Halaman utama website company profile STILVA
-├── style.css        # Stylesheet kustom (tema, grid, animasi, cursor)
-├── app.js           # Logika interaktif, GSAP animations, modal & WhatsApp
-├── logo.svg         # Aset logo lengkap STILVA (vektor SVG)
-├── logo-icon.svg    # Aset ikon monogram SV (vektor SVG)
-└── README.md        # Dokumentasi project
+├── index.html                  # Halaman utama website company profile STILVA
+├── README.md                   # Dokumentasi project
+└── assets/
+    ├── css/
+    │   └── style.css           # Stylesheet kustom (tema, grid, animasi, cursor)
+    ├── js/
+    │   └── app.js              # Logika interaktif, GSAP animations, modal & WhatsApp
+    └── images/
+        ├── logo.svg            # Aset logo lengkap STILVA (vektor SVG)
+        └── logo-icon.svg       # Aset ikon monogram SV / favicon (vektor SVG)
 ```
 
 ---
