@@ -92,4 +92,4 @@ Kemudian buka `http://localhost:8000` di browser.
 
 ## Author
 
-- **Septian Ghozi** (`260558302021`)
+- **Septian Ghozi Mustofa** (`260558302021`)
